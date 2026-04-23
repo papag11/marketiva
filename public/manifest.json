@@ -1,0 +1,21 @@
+{
+    "name": "MalikShop",
+    "short_name": "MalikShop",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#e11d48",
+    "description": "Marketplace MalikShop dengan fitur belanja, live shopping, dan chat.",
+    "icons": [
+        {
+            "src": "/icons/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
